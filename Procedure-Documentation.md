@@ -16,9 +16,9 @@
 
 Helper Procedures
 
-# Notes
+## Notes
 
-## Setting Values on Tables with Foreign Keys
+### Setting Values on Tables with Foreign Keys
 JUTS deals with foreign keys by dropping the constraints, modifying values, and then re-adding them.
 
 If the data you provide in the @initialValuesCSV violates FK constraints and you do not set @ignoreConstraints = 1, you may get an error like the following:
@@ -28,7 +28,7 @@ If the data you provide in the @initialValuesCSV violates FK constraints and you
 
 To fix this, either correct your data or set @ignoreConstraints = 1.
 
-## Binary Data Types
+### Binary Data Types
 
 This applies to binary datatypes, such as UNIQUEIDENTIFIER.
 

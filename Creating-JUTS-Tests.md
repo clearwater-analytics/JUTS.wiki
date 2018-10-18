@@ -27,7 +27,7 @@ Below is a working example of a JUTS unit test.
 
 ## Setup
 This will set up the objects we want to test.
-```
+```sql
 -------------------------------------------------
 -- Here are the tables we will be working with
 -------------------------------------------------
@@ -99,7 +99,7 @@ GO
 
 ## Example
 This will test the above objects to ensure they work as intended.
-```
+```sql
 -------------------------------------------------
 -- JUTS TESTS
 -------------------------------------------------

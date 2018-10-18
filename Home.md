@@ -14,7 +14,7 @@
 
 ## What is JUTS
 JUTS is a simple SQL unit testing framework written in T-SQL.
-JUTS can work as a stand-alone, user-run script or be set up to run with a deployment tool like liquibase.
+JUTS can work as a stand-alone, user-run script or be set up to run with a deployment tool like [Liquibase](https://www.liquibase.org/).
 
 ## What can/can't it do?
 

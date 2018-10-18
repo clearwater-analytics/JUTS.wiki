@@ -1,5 +1,7 @@
 # Procedures
 
+## Core Procedures
+
 [juts.CreateTestScenario](https://github.com/clearwater-analytics/JUTS/wiki/Procedure-Documentation-:-juts.CreateTestScenario)
 
 [juts.AddCommandToScenario](https://github.com/clearwater-analytics/JUTS/wiki/Procedure-Documentation-:-juts.AddCommandToScenario)
@@ -9,6 +11,10 @@
 [juts.RunScenario](https://github.com/clearwater-analytics/JUTS/wiki/Procedure-Documentation-:-juts.RunScenario)
 
 [juts.ResetState](https://github.com/clearwater-analytics/JUTS/wiki/Procedure-Documentation-:-juts.ResetState)
+
+## Helpers
+
+Helper Procedures
 
 # Notes
 

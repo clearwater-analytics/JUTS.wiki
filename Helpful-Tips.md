@@ -4,7 +4,7 @@ If the date is inconsequential, the best way to deal with it is to add it to the
 
 One method is to create a wrapper function, as shown below.
 
-```
+```sql
 ALTER FUNCTION dbo.getDateWrapper()
 RETURNS DATETIME
 BEGIN
@@ -15,7 +15,7 @@ GO
 
 This can be used in your procedure or function like so:
 
-```
+```sql
 -- Call it once and store the result so T-SQL doesn't call it for each row
 DECLARE @date DATETIME = dbo.getDateWrapper()
 -- ...
@@ -24,7 +24,7 @@ SELECT @date
 
 This can then be mocked in JUTS:
 
-```
+```sql
 -- Mock the date function
 EXEC juts.addCommandToScenario
     @scenarioId = @scenarioId

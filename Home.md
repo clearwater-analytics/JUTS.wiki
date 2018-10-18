@@ -10,7 +10,7 @@
 
 [Helpful Tips](https://github.com/clearwater-analytics/JUTS/wiki/Helpful-Tips)
 
-#About JUTS
+# About JUTS
 
 ## What is JUTS
 JUTS is a simple SQL unit testing framework written in T-SQL.

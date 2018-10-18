@@ -1,5 +1,7 @@
 # Wiki Contents
 
+[About JUTS](https://github.com/clearwater-analytics/JUTS/wiki/About-JUTS)
+
 [Setting Up JUTS](https://github.com/clearwater-analytics/JUTS/wiki/Setting-up-JUTS)
 
 [Creating JUTS Tests](https://github.com/clearwater-analytics/JUTS/wiki/Creating-JUTS-Tests)

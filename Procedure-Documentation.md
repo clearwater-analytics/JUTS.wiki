@@ -14,7 +14,9 @@
 
 ## Helpers
 
-Helper Procedures
+[juts.generateValueForType](https://github.com/clearwater-analytics/JUTS/wiki/Procedure-Documentation-:-juts.generateValueForType)
+
+[juts.tableToCSV](https://github.com/clearwater-analytics/JUTS/wiki/Procedure-Documentation-:-juts.tableToCSV)
 
 ## Notes
 

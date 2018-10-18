@@ -6,7 +6,7 @@ As of now, the files that need to run are juts.sql and (optionally) juts.helpers
 # JUTS with Liquibase
 JUTS can be set up to run with liquibase by using the included XML files, juts.setup.xml and juts.checkResults.xml.
 Here is an example of how to include these files into your changeset file:
-```
+```xml
 ...
 
 <!-- Not required but highly recommended -->

@@ -29,6 +29,6 @@ Gives a reasonable value of a specified type.
 </table>
 
 Example Usage
-```
+```sql
 EXEC juts.generateValueForType @datatype = 'INT', @offset = 1
 ```

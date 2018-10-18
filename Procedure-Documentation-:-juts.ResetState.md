@@ -9,6 +9,6 @@ For convenience while developing, this procedure will clear out the scenarios th
 </table>
 
 Example Usage
-```
+```sql
 EXEC juts.ResetState
 ```

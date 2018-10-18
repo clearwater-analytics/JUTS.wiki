@@ -86,7 +86,7 @@ Adds a table to a scenario. The table can be given an initial value, an expected
  </table>
 
 Example Usage
-```
+```sql
 EXEC juts.AddTableToScenario
     @scenarioId = @scenarioId
 ,   @tableSchema = 'dbo'

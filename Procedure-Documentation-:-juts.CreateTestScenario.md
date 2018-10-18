@@ -26,7 +26,7 @@ Creates a new scenario to be exercised when juts.RunScenarios is called.
 </table>
 
 Example usage
-```
+```sql
 DECLARE @scenarioId INT
 
 EXEC @scenarioId = juts.CreateTestScenario

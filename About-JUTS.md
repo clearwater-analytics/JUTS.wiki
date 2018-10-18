@@ -14,6 +14,24 @@ JUTS should not be used to
 * Regression test
 * Manipulate data
 
+# Limitations
+
+JUTS currently can only check one result set per stored procedure. If you have a stored procedure that leverages multi-resultsets, only the last result set will be checked.
+
+For example, consider the below code:
+
+```
+CREATE PROCEDURE dbo.Test
+AS
+    -- First result set
+    SELECT 1 as A
+    -- Second result set
+    SELECT 2 as B, 3 as C
+GO
+```
+
+In this example, JUTS can only verify the results of the second query ("'2','3'", in this case).
+
 # How does it work?
 
 The setup scripts will create a "juts" schema with all of the required objects in it. Tests are run in transactions that are rolled back upon test completion, even if an error occurs during the test.

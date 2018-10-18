@@ -75,7 +75,7 @@ Adds SQL to be executed to a scenario. This is typically used for stored procedu
 </table>
 
 Example Usage
-```
+```sql
 EXEC juts.addCommandToScenario
     @scenarioId = @scenarioId
 ,   @command = 'EXEC dbo.myProc @p = 1'

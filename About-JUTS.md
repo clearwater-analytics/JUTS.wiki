@@ -21,7 +21,7 @@ JUTS currently can only check one result set per stored procedure. If you have a
 
 For example, consider the below code:
 
-```
+```sql
 CREATE PROCEDURE dbo.Test
 AS
     -- First result set

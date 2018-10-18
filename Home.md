@@ -35,7 +35,7 @@ The setup scripts will create a "juts" schema with all of the required objects i
 The steps looks like this:
 * While there are tests
   * A transaction is started
-  * If any tables were added to the scenario with an initial state, the table is truncated and populated with the requested values
+  * If any tables were added to the scenario with an initial state, the table is truncated and populated with the specified values
   * The commands are executed and the outputs are compared
   * If any tables were added to the scenario with an expected state, the states are checked
   * The transaction is rolled back

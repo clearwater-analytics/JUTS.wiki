@@ -43,7 +43,7 @@ Turns a table into a CSV string that is usable by JUTS.
 </table>
 
 Example Usage
-```
+```sql
 DECLARE @csv VARCHAR(MAX)
 EXEC juts.tableToCSV @database = 'tempdb', @schema = '', @table = '#temp', @data = @csv OUTPUT
 SELECT @csv

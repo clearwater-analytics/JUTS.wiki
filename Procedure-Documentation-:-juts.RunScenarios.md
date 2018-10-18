@@ -8,6 +8,6 @@ Executes the scenarios that have been added. At the end of this procedure, juts.
 </table>
 
 Example Usage
-```
+```sql
 EXEC juts.RunScenarios
 ```

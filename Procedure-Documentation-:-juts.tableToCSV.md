@@ -1,19 +1,7 @@
 Turns a table into a CSV string that is usable by JUTS.
 
 <table>
-  <colgroup>
-	 <col/>
-	 <col/>
-	 <col/>
-	 <col/>
-	 <col/>
-  </colgroup>
   <tbody>
-	 <tr>
-		<th colspan="5">
-		   <h3 id="JUTSHelpers-juts.tableToCSV.1"><strong>juts.tableToCSV</strong></h3>
-		</th>
-	 </tr>
 	 <tr>
 		<th>Parameter</th>
 		<th>Type</th>

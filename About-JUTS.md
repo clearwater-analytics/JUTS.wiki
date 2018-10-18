@@ -13,6 +13,7 @@ JUTS can
 JUTS should not be used to
 * Regression test
 * Manipulate data
+* Verify multi-resultset procedures (unless only the last result set is required; see "Limitations")
 
 # Limitations
 
